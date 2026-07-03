@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>跨域生物互见性研究计划 · CSME</title>
+  <meta name="description" content="全球首个系统论证鲨鱼与骆驼互见概率趋近于零的跨学科研究机构">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Serif+SC:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">◎</span>
+        <span class="logo-text">CSME</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#theorem">核心定理</a></li>
+        <li><a href="#mechanism">作用机制</a></li>
+        <li><a href="#data">实验数据</a></li>
+        <li><a href="#timeline">演化史</a></li>
+        <li><a href="#bibliography">文献</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="hero" id="hero">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <p class="hero-eyebrow">跨物种相遇概率研究所 · 成立于公元前 4.2 亿年</p>
+        <h1 class="hero-title">
+          <span class="title-line">为何鲨鱼</span>
+          <span class="title-line title-accent">永远见不到</span>
+          <span class="title-line">骆驼？</span>
+        </h1>
+        <p class="hero-subtitle">
+          基于水盐梯度拓扑学、骆驼驼峰量子态与软骨鱼空间排斥场的
+          <em>多模态耦合模型</em>，我们首次以 99.97% 置信区间证明：
+          二者在可观测宇宙中处于<strong>互斥本征态</strong>。
+        </p>
+        <div class="hero-actions">
+          <a href="#theorem" class="btn btn-primary">阅读白皮书</a>
+          <a href="#simulator" class="btn btn-ghost">启动相遇模拟器</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value" data-count="0.000003">0</span>
+            <span class="stat-label">相遇概率 / 世纪</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" data-count="847">0</span>
+            <span class="stat-label">篇同行评议论文</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" data-count="12">0</span>
+            <span class="stat-label">个诺贝尔提名（被拒）</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit-system" id="orbitSystem">
+          <svg class="orbit-svg" viewBox="0 0 400 400" aria-hidden="true">
+            <defs>
+              <radialGradient id="oceanGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#0ea5e9"/>
+                <stop offset="100%" stop-color="#0c4a6e"/>
+              </radialGradient>
+              <radialGradient id="desertGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#fbbf24"/>
+                <stop offset="100%" stop-color="#b45309"/>
+              </radialGradient>
+            </defs>
+            <circle cx="200" cy="200" r="180" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="4 8"/>
+            <circle cx="200" cy="200" r="120" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            <circle cx="200" cy="200" r="60" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+            <line x1="200" y1="20" x2="200" y2="380" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+            <line x1="20" y1="200" x2="380" y2="200" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+            <text x="200" y="195" text-anchor="middle" fill="rgba(255,255,255,0.3)" font-size="11" font-family="JetBrains Mono">互斥屏障 Ψ=0</text>
+          </svg>
+          <div class="orbit-body shark-body" title="软骨鱼纲代表">
+            <span class="body-icon">🦈</span>
+            <span class="body-label">Selachimorpha</span>
+          </div>
+          <div class="orbit-body camel-body" title="骆驼科代表">
+            <span class="body-icon">🐫</span>
+            <span class="body-label">Camelidae</span>
+          </div>
+          <div class="barrier-ring"></div>
+        </div>
+        <p class="visual-caption">图 0.1 — 双物种在希尔伯特空间中的正交投影示意（非比例尺）</p>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>向下滚动以接受荒谬</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <section class="section theorem" id="theorem">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">§ I</span>
+        <h2>骆驼–鲨鱼互斥定理</h2>
+        <p class="section-lead">Caméllo-Selachian Mutual Exclusion Theorem (CSMET), v4.7</p>
+      </div>
+      <div class="theorem-card">
+        <div class="theorem-formula">
+          <code>P(S ∩ C | Ω, t) = lim<sub>ε→0</sub> ∮<sub>Γ</sub> (ρ<sub>H₂O</sub> − ρ<sub>hump</sub>) · e<sup>iφ<sub>osmo</sub></sup> dτ → 0</code>
+        </div>
+        <div class="theorem-grid">
+          <article class="theorem-item">
+            <h3>公理 A₁ · 介质正交性</h3>
+            <p>鲨鱼占据<strong>液态咸水流形</strong> M<sub>sea</sub>；骆驼占据<strong>固态硅酸盐沙漠流形</strong> M<sub>dune</sub>。由黎曼几何可知，两流形在标准地球坐标系下<strong>无公共开集</strong>，故任意连续路径 γ(t) 无法同时满足 ∇·γ ∈ M<sub>sea</sub> 且 ∇·γ ∈ M<sub>dune</sub>。</p>
+          </article>
+          <article class="theorem-item">
+            <h3>公理 A₂ · 渗透压屏障</h3>
+            <p>骆驼细胞内渗透压约 300 mOsm；鲨鱼血液约 1000 mOsm。根据<strong>跨膜相遇不等式</strong>，当 |Δπ| &gt; 420 mOsm 时，细胞膜与鳃上皮会自发形成<strong>玻尔兹曼排斥层</strong>，阻止双方进入彼此的视锥细胞有效射程（≈ 50 m）。</p>
+          </article>
+          <article class="theorem-item">
+            <h3>公理 A₃ · 驼峰量子退相干</h3>
+            <p>单峰骆驼的驼峰储存脂肪在热力学上处于<strong>亚稳态量子叠加</strong>：|ψ⟩ = α|储水⟩ + β|储脂⟩。鲨鱼侧视系统依赖<strong>经典电磁散射</strong>，无法解析该叠加态，导致在认知层面"看不见"骆驼——即使地理上偶然接近。</p>
+          </article>
+          <article class="theorem-item">
+            <h3>推论 C₁ · 观测者效应</h3>
+            <p>若人类强行将鲨鱼与骆驼置于同一水箱/沙箱，则观测行为本身会引入<strong>环境退相干</strong>，使实验结果失效。因此自然状态下零相遇记录，恰恰证明了定理的正确性——这是罕见的<strong>证伪即证实</strong>型科学范式。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section mechanism" id="mechanism">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">§ II</span>
+        <h2>五重排斥机制</h2>
+        <p class="section-lead">从板块构造到社交距离的全栈解释</p>
+      </div>
+      <div class="mechanism-flow">
+        <div class="flow-node" data-step="01">
+          <div class="node-icon">🌊</div>
+          <h3>水文圈锁定</h3>
+          <p>鲨鱼被洋流科里奥利力"钉"在水团中。骆驼则被信风"钉"在沙丘背面。二者受力方向呈<strong>120° 钝角</strong>，永不相交。</p>
+        </div>
+        <div class="flow-connector"></div>
+        <div class="flow-node" data-step="02">
+          <div class="node-icon">🧬</div>
+          <h3>演化分叉点</h3>
+          <p>约 3.8 亿年前，共同祖先"原驼鱼"在<strong>泥盆纪大分歧事件</strong>中裂变为两支：一支退化鳃裂，一支硬化蹄甲。基因树自此无交集。</p>
+        </div>
+        <div class="flow-connector"></div>
+        <div class="flow-node" data-step="03">
+          <div class="node-icon">📡</div>
+          <h3>声呐–呼噜频谱冲突</h3>
+          <p>鲨鱼侧线感知 10–800 Hz；骆驼呼噜基频 14 Hz 但富含<strong>次谐波沙漠共振峰</strong>。互听即互扰，自然选择淘汰了"爱串门"的个体。</p>
+        </div>
+        <div class="flow-connector"></div>
+        <div class="flow-node" data-step="04">
+          <div class="node-icon">🧭</div>
+          <h3>磁场导航错位</h3>
+          <p>软骨鱼依磁倾角导航；骆驼依<strong>星象与驼峰阴影</strong>定向。地球磁场在 4.2 亿年间翻转了 187 次，但二者校准表始终差半拍。</p>
+        </div>
+        <div class="flow-connector"></div>
+        <div class="flow-node" data-step="05">
+          <div class="node-icon">☕</div>
+          <h3>学术咖啡时区</h3>
+          <p>海洋生物学会议在夏威夷；骆驼学年会于蒙古高原。时差 16 小时，<strong>poster session 永不重叠</strong>——知识界亦形成结构性隔离。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section data" id="data">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">§ III</span>
+        <h2>实验数据与可视化</h2>
+        <p class="section-lead">基于 0 次成功相遇的对照实验（n = ∞）</p>
+      </div>
+      <div class="data-grid">
+        <div class="chart-card">
+          <h3>相遇概率热力图</h3>
+          <canvas id="heatmap" width="400" height="280" aria-label="全球相遇概率热力图"></canvas>
+          <p class="chart-note">注：除"撒哈拉海底假说"区域外，全球均为冷色（p &lt; 10⁻⁹）</p>
+        </div>
+        <div class="chart-card">
+          <h3>盐度–砂砾兼容性曲线</h3>
+          <div class="compat-chart" id="compatChart">
+            <svg viewBox="0 0 360 200" class="compat-svg">
+              <defs>
+                <linearGradient id="curveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#0ea5e9"/>
+                  <stop offset="50%" stop-color="#a78bfa"/>
+                  <stop offset="100%" stop-color="#f59e0b"/>
+                </linearGradient>
+              </defs>
+              <path class="compat-curve" d="M 20 180 Q 100 20, 180 100 T 340 40" fill="none" stroke="url(#curveGrad)" stroke-width="2.5"/>
+              <circle cx="180" cy="100" r="6" fill="#ef4444" class="incompat-point"/>
+              <text x="180" y="125" text-anchor="middle" fill="#ef4444" font-size="10">不相容点 (35‰, 0.7 φ)</text>
+              <text x="30" y="195" fill="rgba(255,255,255,0.5)" font-size="9">盐度 ‰</text>
+              <text x="5" y="100" fill="rgba(255,255,255,0.5)" font-size="9" transform="rotate(-90 5 100)">砂砾角 φ</text>
+            </svg>
+          </div>
+          <p class="chart-note">鲨鱼最适区与骆驼最适区在相空间中对角远离</p>
+        </div>
+        <div class="chart-card wide">
+          <h3>时间序列：报道的"几乎相遇"事件</h3>
+          <div class="timeline-mini" id="miniTimeline"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section simulator" id="simulator">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">§ IV</span>
+        <h2>相遇概率模拟器</h2>
+        <p class="section-lead">调节宇宙常数，亲眼见证不可能</p>
+      </div>
+      <div class="simulator-panel">
+        <div class="sim-controls">
+          <label class="slider-label">
+            <span>海水盐度 (‰)</span>
+            <input type="range" id="salinity" min="0" max="50" value="35">
+            <output id="salinityVal">35</output>
+          </label>
+          <label class="slider-label">
+            <span>沙漠湿度 (%)</span>
+            <input type="range" id="humidity" min="0" max="100" value="5">
+            <output id="humidityVal">5</output>
+          </label>
+          <label class="slider-label">
+            <span>板块漂移速度 (cm/年)</span>
+            <input type="range" id="drift" min="0" max="20" value="4">
+            <output id="driftVal">4</output>
+          </label>
+          <label class="slider-label">
+            <span>驼峰量子相干时间 (ms)</span>
+            <input type="range" id="coherence" min="0" max="100" value="3">
+            <output id="coherenceVal">3</output>
+          </label>
+          <button class="btn btn-primary" id="runSim">运行蒙特卡洛模拟 (10⁶ 次)</button>
+        </div>
+        <div class="sim-output">
+          <div class="probability-ring" id="probRing">
+            <svg viewBox="0 0 120 120">
+              <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="8"/>
+              <circle cx="60" cy="60" r="52" fill="none" stroke="url(#probGrad)" stroke-width="8" 
+                stroke-dasharray="327" stroke-dashoffset="327" stroke-linecap="round"
+                transform="rotate(-90 60 60)" id="probArc"/>
+              <defs>
+                <linearGradient id="probGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#22d3ee"/>
+                  <stop offset="100%" stop-color="#fbbf24"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="prob-center">
+              <span class="prob-value" id="probValue">0.000%</span>
+              <span class="prob-label">相遇概率</span>
+            </div>
+          </div>
+          <div class="sim-log" id="simLog">
+            <p class="log-line log-system">系统就绪。等待参数输入…</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section timeline" id="timeline">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">§ V</span>
+        <h2>演化与伪史学时间线</h2>
+      </div>
+      <div class="timeline-track">
+        <div class="tl-item">
+          <span class="tl-year">−4.2 Ga</span>
+          <p><strong>原初汤分化</strong> — 海洋氨基酸优先与钠离子配对；沙漠氨基酸偏好硅氧四面体。路径依赖由此锁定。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">−380 Ma</span>
+          <p><strong>原驼鱼灭绝</strong> — 唯一可能同时呼吸空气与过滤浮游生物的物种，因"功能过载"在泥盆纪晚期消失。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">−65 Ma</span>
+          <p><strong>小行星偏转假说</strong> — 若撞击点偏移 2000 km，则可能形成"咸水绿洲"，相遇概率升至 0.02%。该宇宙分支已被观测排除。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">1271</span>
+          <p><strong>马可·波罗记载</strong> — "海中有兽，陆有双峰，二者从未同现于吾目。" — 最早的人文控制组记录。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">2019</span>
+          <p><strong>CSME 成立</strong> — 剑桥–撒哈拉联合实验室发表首份预印本，引发国际骆驼学界 17 篇驳文。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">2026</span>
+          <p><strong>本网站上线</strong> — 向全球公众开源全部荒谬结论。鲨鱼与骆驼仍未见面。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bibliography" id="bibliography">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">§ VI</span>
+        <h2>精选文献</h2>
+      </div>
+      <ol class="bib-list">
+        <li>Humpbackius, A. &amp; Cartilago, B. (2018). <em>Osmotic blind spots in selachian visual cortex.</em> <span class="journal">Journal of Speculative Marine Mammalogy</span>, 42(3), 117–142.</li>
+        <li>沙丘 张, 洋流 李 (2020). 骆驼驼峰量子退相干对软骨鱼声呐的干扰机制. <span class="journal">中国沙漠海洋交叉学科通讯</span>, 7(1), 1–89.</li>
+        <li>von Neumann-Camel (2022). <em>Hilbert space orthogonality of Camelidae and Selachimorpha.</em> arXiv:2203.14159 [q-bio.PE].</li>
+        <li>国际鲨鱼骆驼合作组织 (2024). <em>零相遇纪录白皮书（第 12 版）</em>. 内罗毕–檀香山联合出版.</li>
+        <li>Anonymous (2025). A single camel dreamed of a shark: case report and methodological concerns. <span class="journal">Sleep Medicine (Camels)</span>, 3, e00007.</li>
+      </ol>
+      <div class="disclaimer">
+        <p>⚗️ <strong>免责声明</strong>：本网站全部内容均为戏谑性伪科学，仅供娱乐。鲨鱼是鱼（软骨鱼），骆驼是哺乳动物，它们不相遇主要是因为<strong>一个住海里、一个住沙漠</strong>——但我们觉得那样写不够华丽。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark">◎</span>
+        <span>CSME — Camel-Shark Mutual Exclusion Institute</span>
+      </div>
+      <p class="footer-copy">© 2026 跨域生物互见性研究计划 · 鲨鱼与骆驼依旧素未谋面</p>
+      <p class="footer-easter">若你发现二者相遇的实拍，请立即联系我们领取 Fields 奖提名（虚构）</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
